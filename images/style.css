@@ -1,0 +1,32 @@
+body{
+    margin: 0px;
+    font-family: "Roboto Condensed", sans-serif;
+}
+ .header {
+background-color:rgba(255, 0, 0, 0.753);
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 10px 50px;
+}
+.logo{
+    width: 100px;
+}
+.header-link a{
+    color: rgb(255, 252, 254);
+padding: 05px 25px;
+text-decoration: none;
+border-radius: 15px;
+}
+.header-link a:hover{
+   background-color: hsla(0, 100%, 68%, 0.836);
+}
+.header-link button{
+background-color: aqua;
+border: none;
+padding: 05px 25px;
+border-radius: 15px;
+}
+.header-link button:hover{
+    background-color: blue;
+}

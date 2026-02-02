@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+<style>
+    body{
+    margin: 0px;
+    font-family: "Roboto Condensed", sans-serif;
+}
+ .header {
+background-color:rgba(255, 0, 0, 0.753);
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 10px 50px;
+}
+.logo{
+    width: 100px;
+}
+.header-link a{
+    color: rgb(255, 252, 254);
+padding: 05px 40px;
+text-decoration: none;
+border-radius: 15px;
+}
+.header-link a:hover{
+   background-color: hsla(0, 100%, 50%, 0.753);
+}
+.btn{
+background-color: rgba(0, 255, 42, 0.986);
+border: none;
+padding: 05px 25px;
+border-radius: 15px;
+}
+.btn:hover{
+    background-color: blue;
+}
+.landing-page{
+    background-color: rgba(255, 0, 0, 0.753);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    color: aliceblue;
+    border-radius: 0 0 50px 50px;
+}
+.landing-page-left{
+    width: 500px;
+}
+.search input{
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    height: 30px;
+    padding: 0 10px
+}
+.search button{
+    position: absolute;
+    left: 180px;
+height: 30px;
+}
+.landing-page-image-container img{
+    border-radius: 20px;
+width: 300px;
+}
+.trending-container{
+    padding: 25px 50px;
+}
+.trending-container span{
+    color: rgba(255, 2, 2, 0.733);
+    text-transform: uppercase;
+    font-size: 14px;
+}
+.trendingHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.trendingHeader h1{
+    margin-top: 0;
+}
+.trending-card{
+    display: flex;
+    gap: 15px;
+
+}
+
+
+.card{
+    width: 300px;
+     background-color: rgb(221, 236, 252);
+     border-radius: 25px;
+     overflow: hidden;
+}
+.ppp{
+    border-radius: 25px 25px 0 0;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.card-info{
+    display: flex;
+    justify-content: space-between;
+align-items: center;
+    padding: 5px 25px;
+}
+.card-name a{
+  color: rgba(255, 0, 0, 0.877);
+text-decoration: none;
+border-radius: 15px;
+}
+.card-name a:hover{
+background-color: rgba(164, 164, 252, 0.815);
+padding: 10px
+
+}
+</style>
+<title>GRM Store</title>
+</head>
+<body>
+    <!--header-->
+  <div class="header"> 
+    <img class="logo"src="images/XBOX_logo_2012.svg.png"/>
+  <div class="header-link">
+  <a href="#">home </a>
+  <a href="#">our shop</a>
+  <a href="#">contact</a>
+  <button class="btn">sing in</button>
+  </div>
+  </div>
+
+  <!--landing page-->
+  <div class="landing-page"> 
+    <div class="landing-page-left">
+<span><h4>weclome to GRM</h4></span>
+<h1>BEST GAMING EVER!</h1>
+<p>
+    <h4>Welcome to our gaming website 🎮
+Here you’ll find the best and most fun games all in one place! Online games, casual games, challenges, adventure, and action games for all ages.
+Enjoy a smooth and fast gaming experience with no downloads required.
+Jump in, play, challenge your friends, and experience nonstop excitement! 🚀</h4></p>
+<div class="search">
+    <input placeholder="start tayping..."/>
+    <button class="btn">Search</button>
+</div>
+    </div>
+    <div class="landing-page-image-container">
+        <img src="images/b883506c-00a8-4ced-b0e3-3457ed4fa1b9.jpg" />
+    </div>
+  </div>
+  <!--tranding games-->
+  <div class="trending-container">
+    <span>Trending</span>
+    <div class="trendingHeader">
+<h1>Trending Game</h1>
+<button class="btn">view all</button>
+    </div>
+    <div class="trending-card">
+
+    <div class="card">
+        <img class="ppp" src="images/cbbf4.jpg"/>
+        <div class="card-info">
+            <div class="card-name">
+                <p>Football</p>
+                <h3><a href="https://www.01net.com/telecharger/jeux/simulations/ea-sports-fc-26.html/win64-360660/" target="_blank">FC26</a></h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img class="ppp" src="images/battlefield-6.jpg"/>
+        <div class="card-info">
+            <div class="card-name">
+                <p>Action</p>
+                <h3><a href="https://battlefield-6.fr.softonic.com/telecharger" target="_blank">Battlefield 6</a></h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img class="ppp" src="images/Red_Dead_Redemption_II.jpg"/>
+        <div class="card-info">
+            <div class="card-name">
+                <p>Action</p>
+                <h3><a href="https://red-dead-redemption-2.fr.malavida.com/windows/download#" target="_blank">Red Dead 2</a></h3>
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <img class="ppp" src="images/b883506c-00a8-4ced-b0e3-3457ed4fa1b9.jpg"/>
+        <div class="card-info">
+            <div class="card-name">
+                <p>creative</p>
+                <h3><a href="https://roblox.fr.uptodown.com/windows/telecharger" target="_blank">Roblox</a></h3>
+            </div>
+        </div>
+    </div>"
+
+    </div>
+</div>
+</div>
+</div>
+</body>
